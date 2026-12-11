@@ -2,7 +2,7 @@
 
 How to create your own AI girlfriend covering choose appearance write personality add voice and memory. Best builder apps. Independent overview. Features and limits differ across tools.
 
-[Start creating](https://chubby-gf.com/createown)
+[Start creating](https://chubby-gf.com/createownssss)
 
 ![Create Your Own AI Girlfriend](./create_hero.jpg)
 
@@ -32,7 +32,7 @@ Character creation tools vary in depth. Some offer simple fields for name appear
 | Content flexibility | More restricted | Broader on most plans |
 
 <p align="center">
-  <a href="https://chubby-gf.com/createown"><img src="./create_cta1.jpg" width="210" alt="Create"></a>
+  <a href="https://chubby-gf.com/createownssss"><img src="./create_cta1.jpg" width="210" alt="Create"></a>
 </p>
 
 ---
@@ -77,7 +77,7 @@ People seeking character conversations with fewer restrictions those who prefer 
 These platforms work best for users who enjoy iterative character building and are willing to adjust prompts based on early results. They are less suitable for people who want a fully polished companion immediately or who need guaranteed long term memory without upgrading. Browser access means the tools work on desktop and phone without installation though some users prefer dedicated apps when available.
 
 <p align="center">
-  <a href="https://chubby-gf.com/createown"><img src="./create_cta2.jpg" width="210" alt="Plans"></a>
+  <a href="https://chubby-gf.com/createownssss"><img src="./create_cta2.jpg" width="210" alt="Plans"></a>
 </p>
 
 ---
@@ -85,7 +85,7 @@ These platforms work best for users who enjoy iterative character building and a
 create your own ai girlfriend · step by step · appearance · personality · voice · memory · builder apps
 
 <p align="center">
-  <a href="https://chubby-gf.com/createown">Check live options</a>
+  <a href="https://chubby-gf.com/createownssss">Check live options</a>
 </p>
 
 Independent overview. Features and pricing change. Verify on the live site.
